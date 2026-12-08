@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">КабельРадар</string>
+
+    <!-- Modes -->
+    <string name="mode_radar">Радар</string>
+    <string name="mode_heatmap">Слід стіни</string>
+    <string name="mode_oscilloscope">Сигнал</string>
+
+    <!-- Status labels -->
+    <string name="status_idle">Норма</string>
+    <string name="status_weak">Норма (фонові коливання)</string>
+    <string name="status_medium">Сигнал • Провід поруч</string>
+    <string name="status_strong">Сигнал • КАБЕЛЬ ПІД СЕНСОРОМ</string>
+    <string name="status_ac_detected">Змінний струм</string>
+    <string name="status_static_field">Постійне поле</string>
+    <string name="status_sensor_missing">Магнітометр на цьому пристрої недоступний</string>
+    <string name="status_sensor_missing_desc">Для пошуку електрокабелів потрібен вбудований тривісний магнітометр (датчик магнітного поля).</string>
+
+    <!-- Accuracy -->
+    <string name="accuracy_high">Точність: висока</string>
+    <string name="accuracy_medium">Точність: середня</string>
+    <string name="accuracy_low">Точність: низька</string>
+    <string name="accuracy_unreliable">Потрібне калібрування</string>
+
+    <!-- Telemetry & Units -->
+    <string name="unit_microtesla">мкТл</string>
+    <string name="unit_hertz">Гц</string>
+    <string name="unit_degrees">°</string>
+    <string name="label_delta_b">ΔB від фону</string>
+    <string name="label_signal">Сигнал</string>
+    <string name="label_ac_ripple">AC пульсація</string>
+    <string name="label_angle">Орієнтація</string>
+    <string name="label_offset_center">По центру</string>
+    <string name="label_offset_left">Лівіше</string>
+    <string name="label_offset_right">Правіше</string>
+    <string name="label_baseline_ready">Фон обнулено</string>
+    <string name="label_baseline_calibrating">Калібрування фону…</string>
+    <string name="label_baseline_pending">Очікування фону</string>
+    <string name="label_threshold_value">Поріг: %d мкТл</string>
+    <string name="label_baseline_auto">Авто-фон</string>
+    <string name="label_peak_hold">Пік: %.1f мкТл</string>
+
+    <!-- Actions -->
+    <string name="action_zero_baseline">Обнулити фон</string>
+    <string name="action_reset_peak">Скинути пік</string>
+    <string name="action_clear_trail">Очистити слід</string>
+    <string name="action_mark_point">Зафіксувати точку</string>
+    <string name="action_pause">Пауза</string>
+    <string name="action_resume">Сканувати</string>
+    <string name="action_calibrate">Калібрування</string>
+    <string name="action_settings">Налаштування</string>
+    <string name="action_close">Закрити</string>
+    <string name="action_sound_toggle">Звук детектора</string>
+    <string name="action_vibration_toggle">Вібрація</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Параметри сканера</string>
+    <string name="settings_language">Мова інтерфейсу</string>
+    <string name="settings_lang_system">Системна</string>
+    <string name="settings_lang_uk">Українська</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_ac_freq">Частота мережі</string>
+    <string name="settings_ac_50hz">50 Гц (Україна / ЄС)</string>
+    <string name="settings_ac_60hz">60 Гц (США / ін.)</string>
+    <string name="settings_threshold">Поріг спрацювання</string>
+    <string name="settings_noise_threshold">Поріг шуму (відсів фону)</string>
+    <string name="settings_sensitivity">Чутливість візуалізації</string>
+    <string name="settings_theme">Темна панель приладу</string>
+    <string name="settings_sound">Звукова індикація (Гейгер)</string>
+    <string name="settings_vibration">Тактильна вібрація</string>
+    <string name="settings_auto_baseline">Плавне авто-відстеження фону</string>
+
+    <!-- Calibration guide & diagnostics -->
+    <string name="calibration_title">Калібрування та методика</string>
+    <string name="calibration_step_1">1. Опишіть смартфоном у повітрі «вісімку» (∞) подалі від металу для підвищення точності компаса.</string>
+    <string name="calibration_step_2">2. Прикладіть тильну сторону смартфона паралельно до стіни та натисніть «Обнулити фон» на чистій ділянці.</string>
+    <string name="calibration_step_3">3. Повільно ведіть телефон горизонтально та вертикально. Лінія на радарі показує напрямок магнітного вектора кабелю, а зміна знаку Z — перетин центру проводу.</string>
+    <string name="calibration_note">Зверніть увагу: магнітометр найкраще виявляє кабелі під навантаженням або в металевій гофрі. Непрацюючі дроти без навантаження дають слабший сигнал.</string>
+    <string name="diag_smoothed_axes">Згладжені осі: X=%1$.1f  Y=%2$.1f  Z=%3$.1f мкТл</string>
+    <string name="diag_baseline_axes">База (фон): X0=%1$.1f  Y0=%2$.1f  Z0=%3$.1f мкТл</string>
+    <string name="diag_delta_axes">Відхилення: ΔX=%1$.1f  ΔY=%2$.1f  ΔZ=%3$.1f мкТл</string>
+
+    <!-- Sweep / Wall Trail & Oscilloscope -->
+    <string name="heatmap_hint">Ведіть смартфон уздовж стіни — піки яскравості фіксують провідники</string>
+    <string name="marked_points_title">Зафіксовані точки (%d)</string>
+    <string name="marked_points_empty">Ще немає міток. Натисніть «Зафіксувати точку» над піком сигналу.</string>
+    <string name="marked_point_label">Точка #%d</string>
+    <string name="marked_point_meta">%1$s • Кут %2$d° • AC %3$.1f мкТл</string>
+    <string name="osc_legend_dx">ΔBx</string>
+    <string name="osc_legend_dy">ΔBy</string>
+    <string name="osc_legend_dz">ΔBz</string>
+    <string name="osc_legend_ac">AC</string>
+    <string name="osc_sample_rate">Fs: %d Гц</string>
+    <string name="osc_total_b">|B| = %.1f мкТл</string>
+
+    <!-- Trace fault / break / short-circuit mode -->
+    <string name="trace_mode_toggle">Пошук обриву / КЗ</string>
+    <string name="trace_status_seeking">Наведіть на кабель для захоплення траси…</string>
+    <string name="trace_status_locked">Трасу захоплено (%.1f мкТл) • Ведіть уздовж кабелю</string>
+    <string name="trace_status_fault_drop">Різкий спад сигналу (-%d%%)! Ймовірний обрив або КЗ</string>
+    <string name="trace_fault_reset">Скинути</string>
+    <string name="heatmap_fault_badge">Позначка ⚡ — різкий спад сигналу</string>
+</resources>

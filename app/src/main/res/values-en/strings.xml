@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">CableRadar</string>
+
+    <!-- Modes -->
+    <string name="mode_radar">Radar</string>
+    <string name="mode_heatmap">Wall Trail</string>
+    <string name="mode_oscilloscope">Signal</string>
+
+    <!-- Status labels -->
+    <string name="status_idle">Normal</string>
+    <string name="status_weak">Normal (background jitter)</string>
+    <string name="status_medium">Signal • Wire nearby</string>
+    <string name="status_strong">Signal • CABLE UNDER SENSOR</string>
+    <string name="status_ac_detected">AC current</string>
+    <string name="status_static_field">Static field</string>
+    <string name="status_sensor_missing">Magnetometer unavailable on this device</string>
+    <string name="status_sensor_missing_desc">A built-in 3-axis magnetometer (magnetic field sensor) is required to detect electrical cables.</string>
+
+    <!-- Accuracy -->
+    <string name="accuracy_high">Accuracy: high</string>
+    <string name="accuracy_medium">Accuracy: medium</string>
+    <string name="accuracy_low">Accuracy: low</string>
+    <string name="accuracy_unreliable">Calibration needed</string>
+
+    <!-- Telemetry & Units -->
+    <string name="unit_microtesla">µT</string>
+    <string name="unit_hertz">Hz</string>
+    <string name="unit_degrees">°</string>
+    <string name="label_delta_b">ΔB from baseline</string>
+    <string name="label_signal">Signal</string>
+    <string name="label_ac_ripple">AC ripple</string>
+    <string name="label_angle">Orientation</string>
+    <string name="label_offset_center">Centered</string>
+    <string name="label_offset_left">Left</string>
+    <string name="label_offset_right">Right</string>
+    <string name="label_baseline_ready">Baseline zeroed</string>
+    <string name="label_baseline_calibrating">Calibrating baseline…</string>
+    <string name="label_baseline_pending">Waiting for baseline</string>
+    <string name="label_threshold_value">Threshold: %d µT</string>
+    <string name="label_baseline_auto">Auto-baseline</string>
+    <string name="label_peak_hold">Peak: %.1f µT</string>
+
+    <!-- Actions -->
+    <string name="action_zero_baseline">Zero Baseline</string>
+    <string name="action_reset_peak">Reset Peak</string>
+    <string name="action_clear_trail">Clear Trail</string>
+    <string name="action_mark_point">Mark Point</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Scan</string>
+    <string name="action_calibrate">Calibration</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_close">Close</string>
+    <string name="action_sound_toggle">Detector sound</string>
+    <string name="action_vibration_toggle">Vibration</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Scanner Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_lang_system">System</string>
+    <string name="settings_lang_uk">Українська</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_ac_freq">Mains Frequency</string>
+    <string name="settings_ac_50hz">50 Hz (Europe / UK)</string>
+    <string name="settings_ac_60hz">60 Hz (US / other)</string>
+    <string name="settings_threshold">Trigger Threshold</string>
+    <string name="settings_noise_threshold">Noise Floor (filter background)</string>
+    <string name="settings_sensitivity">Visualization Sensitivity</string>
+    <string name="settings_theme">Dark Instrument Panel</string>
+    <string name="settings_sound">Audio Feedback (Geiger)</string>
+    <string name="settings_vibration">Haptic Vibration</string>
+    <string name="settings_auto_baseline">Smooth Auto-Baseline Drift</string>
+
+    <!-- Calibration guide & diagnostics -->
+    <string name="calibration_title">Calibration &amp; Method</string>
+    <string name="calibration_step_1">1. Move your phone in a figure-8 (∞) pattern away from metal to improve compass accuracy.</string>
+    <string name="calibration_step_2">2. Hold the back of the phone parallel to the wall and tap “Zero Baseline” on a clean spot.</string>
+    <string name="calibration_step_3">3. Slowly sweep horizontally and vertically. The radar line shows the magnetic vector direction of the wire, and a Z-sign flip marks the center crossing.</string>
+    <string name="calibration_note">Note: the magnetometer best detects cables under electrical load or inside metal conduit. Unloaded dead wires produce a much weaker signature.</string>
+    <string name="diag_smoothed_axes">Smoothed axes: X=%1$.1f  Y=%2$.1f  Z=%3$.1f µT</string>
+    <string name="diag_baseline_axes">Baseline: X0=%1$.1f  Y0=%2$.1f  Z0=%3$.1f µT</string>
+    <string name="diag_delta_axes">Delta: ΔX=%1$.1f  ΔY=%2$.1f  ΔZ=%3$.1f µT</string>
+
+    <!-- Sweep / Wall Trail & Oscilloscope -->
+    <string name="heatmap_hint">Sweep along the wall — brightness peaks mark hidden conductors</string>
+    <string name="marked_points_title">Marked Points (%d)</string>
+    <string name="marked_points_empty">No markers yet. Tap “Mark Point” over a signal peak.</string>
+    <string name="marked_point_label">Point #%d</string>
+    <string name="marked_point_meta">%1$s • Angle %2$d° • AC %3$.1f µT</string>
+    <string name="osc_legend_dx">ΔBx</string>
+    <string name="osc_legend_dy">ΔBy</string>
+    <string name="osc_legend_dz">ΔBz</string>
+    <string name="osc_legend_ac">AC</string>
+    <string name="osc_sample_rate">Fs: %d Hz</string>
+    <string name="osc_total_b">|B| = %.1f µT</string>
+
+    <!-- Trace fault / break / short-circuit mode -->
+    <string name="trace_mode_toggle">Break / Short Finder</string>
+    <string name="trace_status_seeking">Hold over cable to lock onto trace…</string>
+    <string name="trace_status_locked">Trace locked (%.1f µT) • Slide along cable</string>
+    <string name="trace_status_fault_drop">Sharp signal drop (-%d%%)! Possible break or short</string>
+    <string name="trace_fault_reset">Reset</string>
+    <string name="heatmap_fault_badge">Marker ⚡ — sharp signal drop</string>
+</resources>

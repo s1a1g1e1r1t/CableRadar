@@ -1,0 +1,6 @@
+{
+  "name": "КабельРадар",
+  "description": "Детектор електрокабелів у стінах за допомогою магнітометра з візуалізацією напрямку кабелю, пульсацій змінного струму 50/60 Гц та карти сканування.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
